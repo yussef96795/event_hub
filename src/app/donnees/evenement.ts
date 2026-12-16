@@ -1,4 +1,4 @@
-import { Evenement } from '../modeles/evenements';
+import { Evenement } from '../modeles/evenement';
 
 export const EVENEMENTS: Evenement[] = [
   {
