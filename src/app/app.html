@@ -1,1 +1,13 @@
-<router-outlet />
+<div class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+  <header>
+    <app-en-tete />
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-8">
+    <router-outlet />
+  </main>
+
+  <footer>
+    <app-pied-page />
+  </footer>
+</div>
